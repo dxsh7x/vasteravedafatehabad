@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vastraveda Boutique Fatehabad</title>
+  <meta
+    name="description"
+    content="VastraVeda Boutique in Aggarwal Colony, Fatehabad, Haryana — Bespoke bridal couture, designer suits, handloom sarees, and custom tailoring near Bal Bharti Senior Secondary School."
+  />
+  <link rel="icon" type="image/jpeg" href="assets/logo-monogram.png" />
+
+  <!-- Editorial & Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Serif+Devanagari:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Interactive Cursor Glow (Desktop) -->
+  <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+
+  <!-- Brand Splash Preloader (Monogram Logo) -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__logo-frame">
+        <img
+          src="assets/logo-monogram.png"
+          alt="VastraVeda Boutique Monogram"
+          class="preloader__logo"
+        />
+      </div>
+      <div class="preloader__line"><span></span></div>
+      <p class="preloader__tag">FATEHABAD &bull; BESPOKE ATELIER</p>
+    </div>
+  </div>
+
+  <!-- Top Utility Ribbon -->
+  <div class="top-ribbon">
+    <div class="container top-ribbon__inner">
+      <div class="top-ribbon__item">
+        <span class="star-accent" aria-hidden="true">&#10022;</span>
+        <span>GC5R+6G3, Bhagwan Colony, Aggarwal Colony, Fatehabad, Haryana 125050</span>
+      </div>
+      <div class="top-ribbon__links">
+        <a href="tel:+918901892770" class="top-ribbon__link" aria-label="Call +91 89018 92770">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+91 89018 92770</span>
+        </a>
+        <span class="top-ribbon__sep" aria-hidden="true">|</span>
+        <a
+          href="https://www.instagram.com/vasteraveda_fatehabad/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="top-ribbon__link"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>@vasteraveda_fatehabad</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__brand" aria-label="VastraVeda Boutique Home">
+        <img
+          src="assets/logo-fullname.png"
+          alt="VastraVeda Boutique Full Logo"
+          class="navbar__logo-full"
+        />
+      </a>
+
+      <nav class="navbar__links" aria-label="Primary Navigation">
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#atelier" class="nav-link">Custom Studio</a>
+        <a href="#craft" class="nav-link">Craftsmanship</a>
+        <a href="#instagram" class="nav-link">Instagram</a>
+        <a href="#visit" class="nav-link">Visit Us</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button
+          class="icon-btn"
+          id="wishlistOpenBtn"
+          aria-label="Open Saved Lookbook"
+          title="Saved Lookbook"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <a href="#appointment" class="btn btn--gold btn--sm desktop-only">Book Fitting</a>
+
+        <button
+          class="hamburger"
+          id="mobileMenuBtn"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <img
+        src="assets/logo-monogram.png"
+        alt="VastraVeda Boutique Monogram"
+        class="mobile-drawer__logo"
+      />
+      <button class="close-btn" id="mobileMenuClose" aria-label="Close Menu">&times;</button>
+    </div>
+    <nav class="mobile-drawer__nav">
+      <a href="#collections" class="mobile-link">Collections</a>
+      <a href="#atelier" class="mobile-link">Custom Studio</a>
+      <a href="#craft" class="mobile-link">Craftsmanship</a>
+      <a href="#instagram" class="mobile-link">Instagram</a>
+      <a href="#visit" class="mobile-link">Visit Us</a>
+      <a href="#appointment" class="mobile-link">Book Fitting</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <p class="muted-label">Aggarwal Colony, Fatehabad</p>
+      <a href="tel:+918901892770" class="btn btn--outline btn--full">+91 89018 92770</a>
+      <a
+        href="https://www.instagram.com/vasteraveda_fatehabad/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--gold btn--full"
+      >
+        @vasteraveda_fatehabad
+      </a>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--crimson" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--gold" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Aggarwal Colony &bull; Fatehabad, Haryana</span>
+          </div>
+
+          <!--<div class="hero__brand-lockup">
+            <img
+              src="assets/logo-fullname.png"
+              alt="VastraVeda Boutique Full Name Logo"
+              class="hero__fullname-logo"
+            />
+          </div>-->
+
+          <h1 class="hero__title">
+            Where Heritage Thread<br />
+            Meets <em>Luxury</em> Couture.
+          </h1>
+
+          <p class="hero__subtitle">
+            Handcrafted bridal lehengas, bespoke designer suits, handloom sarees, and precision
+            made-to-measure tailoring in the heart of Fatehabad.
+          </p>
+
+          <div class="hero__cta-row">
+            <a href="#collections" class="btn btn--gold">
+              <span>Explore Collections</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#atelier" class="btn btn--outline">Design Custom Outfit</a>
+          </div>
+
+          <div class="hero__meta-strip">
+            <div class="meta-pill">
+              <span class="meta-pill__label">Direct Concierge</span>
+              <a href="tel:+918901892770" class="meta-pill__value">+91 89018 92770</a>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-pill__label">Instagram</span>
+              <a
+                href="https://www.instagram.com/vasteraveda_fatehabad/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="meta-pill__value"
+              >
+                @vasteraveda_fatehabad
+              </a>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-pill__label">Mail</span>
+              <span class="meta-pill__value">vasteraveda26@gmail.com</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="editorial-frame">
+            <img
+              src="assets/collection-bridal.jpg"
+              alt="VastraVeda Bridal Couture Lehenga"
+              class="editorial-frame__img"
+              id="heroMainImg"
+            />
+            <div class="editorial-frame__overlay"></div>
+
+            <!-- Floating Monogram Crest -->
+            <div class="monogram-crest" title="VastraVeda Boutique Monogram">
+              <img src="assets/logo-monogram.png" alt="VastraVeda Monogram Emblem" />
+            </div>
+
+            <!-- Interactive Showcase Switcher -->
+            <div class="hero-switcher">
+              <button class="hero-switch-btn active" data-hero-img="assets/collection-bridal.jpg" data-hero-tag="Bridal Zardozi Edit">
+                01. Bridal
+              </button>
+              <button class="hero-switch-btn" data-hero-img="assets/collection-anarkali.jpg" data-hero-tag="Ivory Silk Anarkali">
+                02. Suits
+              </button>
+              <button class="hero-switch-btn" data-hero-img="assets/collection-saree.jpg" data-hero-tag="Midnight Banarasi Drape">
+                03. Sarees
+              </button>
+            </div>
+            <div class="editorial-frame__caption">
+              <span class="star-accent">&#10022;</span>
+              <span id="heroCaptionTag">Bridal Zardozi Edit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Couture Marquee Strip -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>VASTRAVEDA BOUTIQUE</span>
+        <span class="star-accent">&#10022;</span>
+        <span>BRIDAL LEHENGAS</span>
+        <span class="star-accent">&#10022;</span>
+        <span>BESPOKE SUITS</span>
+        <span class="star-accent">&#10022;</span>
+        <span>HANDLOOM SAREES</span>
+        <span class="star-accent">&#10022;</span>
+        <span>AGGARWAL COLONY, FATEHABAD</span>
+        <span class="star-accent">&#10022;</span>
+        <span>CUSTOM TAILORING</span>
+        <span class="star-accent">&#10022;</span>
+        <span>VASTRAVEDA BOUTIQUE</span>
+        <span class="star-accent">&#10022;</span>
+        <span>BRIDAL LEHENGAS</span>
+        <span class="star-accent">&#10022;</span>
+        <span>BESPOKE SUITS</span>
+        <span class="star-accent">&#10022;</span>
+        <span>HANDLOOM SAREES</span>
+        <span class="star-accent">&#10022;</span>
+        <span>AGGARWAL COLONY, FATEHABAD</span>
+        <span class="star-accent">&#10022;</span>
+      </div>
+    </div>
+
+    <!-- Collections & Interactive Filter Grid -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-kicker">Curated Lookbook</p>
+            <h2 class="section-title">Signature <em>Collections</em></h2>
+          </div>
+          <p class="section-desc">
+            Every silhouette is drafted to your exact measurements at our Aggarwal Colony studio.
+            Filter by style, inspect craftsmanship, or save your favorites to inquire on WhatsApp.
+          </p>
+        </div>
+
+        <!-- Category Filters & Search -->
+        <div class="collection-controls" data-reveal>
+          <div class="filter-pills" role="tablist" aria-label="Collection Categories">
+            <button class="filter-pill active" data-filter="all">All Designs</button>
+            <button class="filter-pill" data-filter="bridal">Bridal Couture</button>
+            <button class="filter-pill" data-filter="suits">Designer Suits</button>
+            <button class="filter-pill" data-filter="sarees">Sarees &amp; Drapes</button>
+            <button class="filter-pill" data-filter="festive">Festive Sharara</button>
+            <button class="filter-pill" data-filter="tailoring">Bespoke Blouses</button>
+          </div>
+
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input
+              type="search"
+              id="collectionSearch"
+              placeholder="Search zardozi, silk, bridal..."
+              aria-label="Search boutique designs"
+            />
+          </div>
+        </div>
+
+        <!-- Dynamic Product Grid -->
+        <div class="collection-grid" id="collectionGrid"></div>
+        <p class="empty-state" id="emptyCollectionMsg" hidden>
+          No designs matched your filter. Try selecting "All Designs" or clearing your search.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Bespoke Atelier / Custom Outfit Configurator -->
+    <section class="section section--tinted" id="atelier">
+      <div class="container atelier-layout">
+        <div class="atelier-intro" data-reveal>
+          <div class="brand-badge">
+            <img src="assets/logo-monogram.png" alt="VastraVeda Monogram" />
+            <span>Custom Atelier Studio</span>
+          </div>
+          <h2 class="section-title">Commission Your <em>Bespoke</em> Ensemble</h2>
+          <p class="section-desc">
+            Have an upcoming wedding, Karwa Chauth, sangeet, or festive celebration in Fatehabad?
+            Configure your custom outfit preferences below and send your brief directly to our master
+            tailors on WhatsApp.
+          </p>
+
+          <div class="atelier-photo-card">
+            <img src="assets/atelier-craft.jpg" alt="VastraVeda Tailoring & Embroidery Atelier" />
+            <div class="atelier-photo-card__caption">
+              <strong>Master Cutting &amp; Hand-Embroidery</strong>
+              <span>Precision fit trials at Aggarwal Colony, Fatehabad</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="configurator-card" data-reveal>
+          <div class="configurator-step">
+            <label class="config-label">1. Select Silhouette</label>
+            <div class="option-chips" id="cfgSilhouette">
+              <button type="button" class="chip active" data-value="Bridal Lehenga" data-days="28-35 Days">Bridal Lehenga</button>
+              <button type="button" class="chip" data-value="Designer Anarkali Suit" data-days="10-14 Days">Designer Anarkali</button>
+              <button type="button" class="chip" data-value="Punjabi Suit & Dupatta" data-days="7-10 Days">Punjabi Suit</button>
+              <button type="button" class="chip" data-value="Sharara / Gharara Set" data-days="12-16 Days">Sharara Set</button>
+              <button type="button" class="chip" data-value="Custom Bridal Blouse" data-days="5-7 Days">Bridal Blouse</button>
+            </div>
+          </div>
+
+          <div class="configurator-step">
+            <label class="config-label">2. Craft &amp; Embellishment</label>
+            <div class="option-chips" id="cfgCraft">
+              <button type="button" class="chip active" data-value="Hand Zardozi & Dabka">Hand Zardozi &amp; Dabka</button>
+              <button type="button" class="chip" data-value="Gota Patti & Resham">Gota Patti &amp; Resham</button>
+              <button type="button" class="chip" data-value="Aari & Mirror Work">Aari &amp; Mirror Work</button>
+              <button type="button" class="chip" data-value="Minimalist Pure Silk Cut">Minimalist Pure Silk</button>
+            </div>
+          </div>
+
+          <div class="configurator-step">
+            <label class="config-label">3. Delivery Priority &amp; Measurement Mode</label>
+            <div class="config-two-col">
+              <select id="cfgTimeline" class="dark-select" aria-label="Delivery Priority">
+                <option value="Standard Boutique Timeline">Standard Boutique Timeline</option>
+                <option value="Express Stitching (Priority)">Express Stitching (Priority)</option>
+                <option value="Bridal Trousseau Schedule">Bridal Trousseau Schedule</option>
+              </select>
+              <select id="cfgMeasure" class="dark-select" aria-label="Measurement Mode">
+                <option value="In-Boutique Trial (Aggarwal Colony)">In-Boutique Trial (Aggarwal Colony)</option>
+                <option value="Bring Reference Outfit">Bring Reference Outfit</option>
+                <option value="Share Measurements via WhatsApp">Share Measurements via WhatsApp</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="configurator-step">
+            <label class="config-label" for="cfgNotes">4. Fabric / Color Shade Notes (Optional)</label>
+            <input
+              type="text"
+              id="cfgNotes"
+              class="dark-input"
+              placeholder="e.g., Deep wine velvet with antique gold border, size M..."
+            />
+          </div>
+
+          <div class="config-summary" id="cfgSummary">
+            <div class="config-summary__head">
+              <span class="star-accent">&#10022;</span>
+              <span>Your Custom Design Brief</span>
+              <span class="config-summary__eta" id="cfgEta">Est. 28-35 Days</span>
+            </div>
+            <p id="cfgSummaryText">
+              Bridal Lehenga &bull; Hand Zardozi &amp; Dabka &bull; Standard Boutique Timeline &bull; In-Boutique Trial (Aggarwal Colony)
+            </p>
+          </div>
+
+          <div class="config-actions">
+            <button type="button" class="btn btn--gold btn--full" id="sendCustomWhatsApp">
+              Send Custom Brief via WhatsApp (+91 89018 92770)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship & Couture Process -->
+    <section class="section" id="craft">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-kicker">The VastraVeda Standard</p>
+            <h2 class="section-title">Four Pillars of <em>Perfection</em></h2>
+          </div>
+          <p class="section-desc">
+            Named for the sacred wisdom of textiles (<em>Vastra + Veda</em>), our atelier blends
+            North Indian karigari with contemporary dark-glamour silhouettes.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card" data-reveal>
+            <span class="pillar-card__num">01</span>
+            <h3>Personal Style Consultation</h3>
+            <p>
+              Meet with our stylists select silhouettes, drapes,
+              and color palettes tailored to your occasion and skin tone.
+            </p>
+          </article>
+          <article class="pillar-card" data-reveal>
+            <span class="pillar-card__num">02</span>
+            <h3>Authentic Fabrics &amp; Dyeing</h3>
+            <p>
+              Pure Banarasi brocades, organza, raw silk, velvet, and custom-dyed dupattas sourced
+              with meticulous quality checks.
+            </p>
+          </article>
+          <article class="pillar-card" data-reveal>
+            <span class="pillar-card__num">03</span>
+            <h3>Karigar Handwork</h3>
+            <p>
+              Delicate zardozi, gota patti, resham embroidery, and scalloped borders finished by
+              experienced artisans.
+            </p>
+          </article>
+          <article class="pillar-card" data-reveal>
+            <span class="pillar-card__num">04</span>
+            <h3>Precision Trial &amp; Fit</h3>
+            <p>
+              Every blouse, kurta, and lehenga undergoes dedicated fitting adjustments so you step
+              out feeling effortless and regal.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Showcase Section (@vasteraveda_fatehabad) -->
+    <section class="section section--tinted" id="instagram">
+      <div class="container">
+        <div class="insta-banner" data-reveal>
+          <div class="insta-banner__brand">
+            <div class="insta-avatar">
+              <img src="assets/logo-monogram.png" alt="@vasteraveda_fatehabad Avatar" />
+            </div>
+            <div>
+              <p class="section-kicker">Follow Our Daily Lookbook</p>
+              <h2 class="insta-handle">@vasteraveda_fatehabad</h2>
+              <p class="insta-bio">
+                Fresh bridal arrivals, festive reels, client diaries &amp; custom tailoring reveals from Fatehabad.
+              </p>
+            </div>
+          </div>
+          <a
+            href="https://www.instagram.com/vasteraveda_fatehabad/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--gold"
+          >
+            Open Instagram Profile
+          </a>
+        </div>
+
+        <div class="insta-grid" data-reveal>
+          <a
+            href="https://www.instagram.com/vasteraveda_fatehabad/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="insta-tile"
+          >
+            <img src="assets/collection-bridal.jpg" alt="Bridal Lehenga Feature on Instagram" />
+            <div class="insta-tile__overlay">
+              <span>&#9829; Bridal Couture</span>
+              <small>@vasteraveda_fatehabad</small>
+            </div>
+          </a>
+          <a
+            href="https://www.instagram.com/vasteraveda_fatehabad/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="insta-tile"
+          >
+            <img src="assets/collection-anarkali.jpg" alt="Ivory Anarkali Feature on Instagram" />
+            <div class="insta-tile__overlay">
+              <span>&#9829; Ivory Anarkali</span>
+              <small>@vasteraveda_fatehabad</small>
+            </div>
+          </a>
+          <a
+            href="https://www.instagram.com/vasteraveda_fatehabad/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="insta-tile"
+          >
+            <img src="assets/collection-sharara.jpg" alt="Emerald Sharara Feature on Instagram" />
+            <div class="insta-tile__overlay">
+              <span>&#9829; Festive Sharara</span>
+              <small>@vasteraveda_fatehabad</small>
+            </div>
+          </a>
+          <a
+            href="https://www.instagram.com/vasteraveda_fatehabad/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="insta-tile"
+          >
+            <img src="assets/collection-saree.jpg" alt="Midnight Banarasi Saree Feature on Instagram" />
+            <div class="insta-tile__overlay">
+              <span>&#9829; Banarasi Saree</span>
+              <small>@vasteraveda_fatehabad</small>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book Appointment & Visit Boutique (Location + Map + Contact) -->
+    <section class="section" id="visit">
+      <div class="container visit-grid">
+        <!-- Left: Location & Map -->
+        <div class="visit-info" id="appointment" data-reveal>
+          <p class="section-kicker">Visit The Boutique</p>
+          <h2 class="section-title">Find Us in <em>Fatehabad</em></h2>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-card__label">Boutique Address</span>
+                <p class="contact-card__value">
+                  GC5R+6G3, Bhagwan Colony, Aggarwal Colony,<br />
+                  Fatehabad, Haryana 125050
+                </p>
+                <a
+                  href="https://www.google.com/maps/place/GC5R%2B6G3,+Bhagwan+Colony,+Aggarwal+Colony,+Fatehabad,+Haryana+125050/@29.5080646,75.4412692,233a,75y,136.87h,95.79t/data=!3m7!1e1!3m5!1slpY0VKw9_SchbUDLP9xGsQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5.787741362194012%26panoid%3DlpY0VKw9_SchbUDLP9xGsQ%26yaw%3D136.8676716197613!7i16384!8i8192!4m13!1m7!3m6!1s0x391165deb6736347:0x962c1e02adba23c8!2sGC5R%2B6G3,+Bhagwan+Colony,+Aggarwal+Colony,+Fatehabad,+Haryana+125050!3b1!8m2!3d29.5080125!4d75.4412969!3m4!1s0x391165deb6736347:0x962c1e02adba23c8!8m2!3d29.5080125!4d75.4412969?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  Get Directions on Google Maps &rarr;
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="contact-card__label">Phone &amp; WhatsApp</span>
+                <p class="contact-card__value">
+                  <a href="tel:+918901892770">+91 89018 92770</a>
+                </p>
+                <div class="inline-actions">
+                  <button type="button" class="mini-action-btn" id="copyPhoneBtn">Copy Number</button>
+                  <a
+                    href="https://wa.me/918901892770?text=Hello%20VastraVeda%20Boutique!%20I%20would%20like%20to%20inquire%20about%20a%20custom%20outfit."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mini-action-btn mini-action-btn--gold"
+                  >
+                    Chat on WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div>
+                <span class="contact-card__label">Instagram</span>
+                <p class="contact-card__value">
+                  <a
+                    href="https://www.instagram.com/vasteraveda_fatehabad/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    @vasteraveda_fatehabad
+                  </a>
+                </p>
+                <span class="muted-note">Daily reels, client showcases &amp; festive drops</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Dark-Framed Map -->
+          <div class="map-frame">
+            <iframe
+              title="VastraVeda Boutique Location — Near Bal Bharti Senior Secondary School, Aggarwal Colony, Fatehabad, Haryana"
+              src="https://maps.google.com/maps?q=Bal%20Bharti%20Senior%20Secondary%20School%20Aggarwal%20Colony%20Fatehabad%20Haryana&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Appointment Booking Form -->
+        <div class="booking-panel" data-reveal>
+          <div class="booking-panel__header">
+            <img src="assets/logo-monogram.png" alt="VastraVeda Monogram" class="booking-panel__mark" />
+            <div>
+              <p class="section-kicker">Private Styling Session</p>
+              <h3>Book Your Boutique Visit</h3>
+            </div>
+          </div>
+
+          <form id="bookingForm" class="booking-form" novalidate>
+            <div class="form-group">
+              <label for="clientName">Your Name *</label>
+              <input type="text" id="clientName" class="dark-input" placeholder="e.g., Ananya Sharma" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="clientPhone" class="dark-input" placeholder="+91 98XXX XXXXX" required />
+              </div>
+              <div class="form-group">
+                <label for="visitDate">Preferred Date *</label>
+                <input type="date" id="visitDate" class="dark-input" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceType">Consultation Purpose</label>
+              <select id="serviceType" class="dark-select">
+                <option value="Bridal Lehenga Consultation">Bridal Lehenga Consultation</option>
+                <option value="Designer Suit / Anarkali Stitching">Designer Suit / Anarkali Stitching</option>
+                <option value="Saree & Custom Blouse Tailoring">Saree &amp; Custom Blouse Tailoring</option>
+                <option value="Festive / Trousseau Shopping">Festive / Trousseau Shopping</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="clientNote">Style Notes (Optional)</label>
+              <textarea
+                id="clientNote"
+                rows="3"
+                class="dark-input"
+                placeholder="Share your occasion date, preferred colors, or measurement trial needs..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--full">
+              Confirm Appointment Pass
+            </button>
+          </form>
+
+          <!-- Confirmed Pass View -->
+          <div class="booking-pass" id="bookingPass" hidden>
+            <div class="booking-pass__top">
+              <span class="star-accent">&#10022;</span>
+              <span>VastraVeda Boutique &bull; Appointment Pass</span>
+              <strong id="passRef">#VV-1042</strong>
+            </div>
+            <h4 id="passGreeting">We look forward to welcoming you</h4>
+            <p class="booking-pass__details" id="passDetails"></p>
+            <p class="booking-pass__loc">
+              , GC5R+6G3, Bhagwan Colony, Aggarwal Colony, Fatehabad, Haryana 125050
+            </p>
+            <div class="booking-pass__actions">
+              <button type="button" class="btn btn--gold btn--full" id="passWhatsAppBtn">
+                Send Pass to Boutique WhatsApp (+91 89018 92770)
+              </button>
+              <button type="button" class="btn btn--outline btn--full" id="resetBookingBtn">
+                Book Another Visit
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img
+          src="assets/logo-fullname.png"
+          alt="VastraVeda Boutique Full Name Logo"
+          class="footer__logo-full"
+        />
+        <p class="footer__tagline">
+          Bespoke Indian couture, hand-embroidered bridal ensembles, and precision tailoring in
+          Aggarwal Colony, Fatehabad.
+        </p>
+        <!--<div class="footer__monogram-badge">
+          <img src="assets/logo-monogram.png" alt="VastraVeda Monogram Seal" />
+          <span>Handcrafted with Veda of Style</span>
+        </div>-->
+      </div>
+
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <a href="#collections">Signature Collections</a>
+        <a href="#atelier">Custom Atelier Studio</a>
+        <a href="#craft">Craftsmanship</a>
+        <a href="#instagram">Instagram Lookbook</a>
+        <a href="#appointment">Book a Fitting</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Connect</h4>
+        <a href="tel:+918901892770">+91 89018 92770</a>
+        <a
+          href="https://wa.me/918901892770"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp Concierge
+        </a>
+        <a
+          href="https://www.instagram.com/vasteraveda_fatehabad/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram: @vasteraveda_fatehabad
+        </a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Location</h4>
+        <p class="footer__addr">
+          GC5R+6G3, Bhagwan Colony,<br />
+          Aggarwal Colony, Fatehabad,<br />
+          Haryana 125050
+        </p>
+        <a
+          href="https://www.google.com/maps/place/GC5R%2B6G3,+Bhagwan+Colony,+Aggarwal+Colony,+Fatehabad,+Haryana+125050/@29.5080646,75.4412692,233a,75y,136.87h,95.79t/data=!3m7!1e1!3m5!1slpY0VKw9_SchbUDLP9xGsQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5.787741362194012%26panoid%3DlpY0VKw9_SchbUDLP9xGsQ%26yaw%3D136.8676716197613!7i16384!8i8192!4m13!1m7!3m6!1s0x391165deb6736347:0x962c1e02adba23c8!2sGC5R%2B6G3,+Bhagwan+Colony,+Aggarwal+Colony,+Fatehabad,+Haryana+125050!3b1!8m2!3d29.5080125!4d75.4412969!3m4!1s0x391165deb6736347:0x962c1e02adba23c8!8m2!3d29.5080125!4d75.4412969?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-link"
+        >
+          Open Maps &rarr;
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="yearNow"></span> Vastraveda Boutique, Fatehabad. All rights reserved.</p>
+      <p>Aggarwal Colony &bull; +91 89018 92770 &bull; @vasteraveda_fatehabad</p>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" hidden>
+    <div class="modal__box">
+      <button class="close-btn modal__close" id="qvClose" aria-label="Close Quick View">&times;</button>
+      <div class="modal__grid">
+        <div class="modal__media">
+          <img id="qvImage" src="" alt="" />
+        </div>
+        <div class="modal__body">
+          <span class="modal__kicker" id="qvCategory"></span>
+          <h3 class="modal__title" id="qvTitle"></h3>
+          <p class="modal__price" id="qvPrice"></p>
+          <p class="modal__desc" id="qvDesc"></p>
+
+          <div class="modal__specs">
+            <div>
+              <span>Fabric</span>
+              <strong id="qvFabric"></strong>
+            </div>
+            <div>
+              <span>Craft</span>
+              <strong id="qvCraft"></strong>
+            </div>
+            <div>
+              <span>Fit</span>
+              <strong>Bespoke Made-to-Measure</strong>
+            </div>
+          </div>
+
+          <div class="modal__actions">
+            <a id="qvWhatsApp" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--gold btn--full">
+              Inquire on WhatsApp (+91 89018 92770)
+            </a>
+            <button type="button" id="qvSaveBtn" class="btn btn--outline btn--full">
+              Save to Lookbook
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Lookbook / Wishlist Drawer -->
+  <aside class="wishlist-drawer" id="wishlistDrawer" aria-hidden="true">
+    <div class="wishlist-drawer__head">
+      <div>
+        <span class="section-kicker">Saved Designs</span>
+        <h3>Your Lookbook</h3>
+      </div>
+      <button class="close-btn" id="wishlistCloseBtn" aria-label="Close Lookbook">&times;</button>
+    </div>
+    <div class="wishlist-drawer__list" id="wishlistItems"></div>
+    <div class="wishlist-drawer__foot">
+      <button type="button" class="btn btn--gold btn--full" id="shareWishlistBtn">
+        Share Shortlist on WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Floating Quick Concierge Dock -->
+  <div class="floating-dock" aria-label="Quick Contact Actions">
+    <a
+      href="tel:+918901892770"
+      class="dock-btn"
+      title="Call +91 89018 92770"
+      aria-label="Call VastraVeda Boutique"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+    <a
+      href="https://wa.me/918901892770?text=Hello%20VastraVeda%20Boutique!"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="dock-btn dock-btn--wa"
+      title="WhatsApp +91 89018 92770"
+      aria-label="Message on WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+    <a
+      href="https://www.instagram.com/vasteraveda_fatehabad/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="dock-btn dock-btn--ig"
+      title="Instagram @vasteraveda_fatehabad"
+      aria-label="Open Instagram"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    </a>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
